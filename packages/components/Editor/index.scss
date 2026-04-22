@@ -1,0 +1,22 @@
+// Editor 样式
+.editor {
+  .ql-toolbar {
+    border-radius: 4px 4px 0 0;
+  }
+
+  .ql-container {
+    border-radius: 0 0 4px 4px;
+  }
+
+  .ql-editor {
+    min-height: 200px;
+  }
+}
+
+// 富文本编辑器图片上传按钮
+.editor-upload {
+  .el-button {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,27 @@
+// Hamburger 样式
+.hamburger-container {
+  line-height: 50px;
+  height: 100%;
+  float: left;
+  cursor: pointer;
+  transition: background 0.3s;
+  -webkit-tap-highlight-color: transparent;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+
+  &:hover {
+    background: rgba(0, 0, 0, 0.025);
+  }
+
+  .hamburger {
+    display: inline-block;
+    vertical-align: middle;
+    width: 20px;
+    height: 20px;
+
+    &.is-active {
+      transform: rotate(180deg);
+    }
+  }
+}

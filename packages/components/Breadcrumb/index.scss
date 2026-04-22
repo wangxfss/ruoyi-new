@@ -1,0 +1,44 @@
+// Breadcrumb 样式
+.app-breadcrumb {
+  display: inline-block;
+  font-size: 14px;
+  line-height: 50px;
+  margin-left: 8px;
+
+  .no-redirect {
+    color: #97a8be;
+    cursor: text;
+  }
+
+  .el-breadcrumb__inner {
+    a {
+      color: #606266;
+      font-weight: normal;
+
+      &:hover {
+        color: #409eff;
+        cursor: pointer;
+      }
+    }
+  }
+
+  .el-breadcrumb__separator {
+    color: #c0c4cc;
+  }
+}
+
+// 面包屑动画
+.breadcrumb-enter-active,
+.breadcrumb-leave-active {
+  transition: all 0.5s;
+}
+
+.breadcrumb-enter-from,
+.breadcrumb-leave-active {
+  opacity: 0;
+  transform: translateX(20px);
+}
+
+.breadcrumb-leave-active {
+  position: absolute;
+}

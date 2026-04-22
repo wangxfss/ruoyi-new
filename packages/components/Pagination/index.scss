@@ -1,0 +1,27 @@
+// Pagination 样式
+.pagination-container {
+  position: relative;
+  margin-top: 15px;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: flex-end;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.05);
+}
+
+// 适配移动端
+@media screen and (max-width: 768px) {
+  .pagination-container {
+    padding: 10px;
+    justify-content: center;
+
+    .el-pagination__jump {
+      display: none;
+    }
+
+    .el-pagination__sizes {
+      display: none;
+    }
+  }
+}

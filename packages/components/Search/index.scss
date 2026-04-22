@@ -1,0 +1,47 @@
+// Search 样式
+.header-search {
+  font-size: 0 !important;
+  display: inline-flex;
+  align-items: center;
+
+  .search-icon {
+    cursor: pointer;
+    font-size: 18px;
+    vertical-align: middle;
+    color: #5a5e66;
+    padding: 0 10px;
+    height: 50px;
+    line-height: 50px;
+  }
+
+  .header-search-select {
+    font-size: 14px;
+    transition: width 0.3s;
+    width: 0;
+    overflow: hidden;
+    background: transparent;
+    border-radius: 0;
+    display: inline-block;
+    vertical-align: middle;
+
+    :deep(.el-input__wrapper) {
+      box-shadow: none !important;
+    }
+
+    :deep(.el-input__inner) {
+      border-radius: 0;
+      border: 0;
+      padding-left: 0;
+      padding-right: 0;
+      border-bottom: 1px solid #d9d9d9;
+      vertical-align: middle;
+    }
+  }
+
+  &.show {
+    .header-search-select {
+      width: 210px;
+      margin-left: 10px;
+    }
+  }
+}

@@ -1,0 +1,55 @@
+// ImageUpload 样式
+.component-upload-image {
+  .upload-image {
+    .el-upload {
+      border: 1px dashed var(--el-border-color);
+      border-radius: 6px;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: var(--el-transition-duration-fast);
+
+      &:hover {
+        border-color: var(--el-color-primary);
+      }
+    }
+
+    .el-icon--upload {
+      font-size: 28px;
+      color: #8c939d;
+      width: 178px;
+      height: 178px;
+      text-align: center;
+      line-height: 178px;
+    }
+
+    .el-upload__text {
+      position: absolute;
+      bottom: 30px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      color: #606266;
+      font-size: 12px;
+
+      em {
+        color: var(--el-color-primary);
+        font-style: normal;
+      }
+    }
+
+    .el-upload__tip {
+      margin-top: 8px;
+      color: #606266;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    // 隐藏上传按钮
+    &.hide {
+      .el-upload--picture-card {
+        display: none;
+      }
+    }
+  }
+}

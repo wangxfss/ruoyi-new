@@ -1,0 +1,55 @@
+// Crontab 样式
+.crontab-container {
+  padding: 10px;
+
+  .el-tabs {
+    margin-bottom: 15px;
+  }
+
+  .crontab-info {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 10px;
+
+    .crontab-info-title {
+      min-width: 120px;
+      font-weight: bold;
+      color: #606266;
+    }
+
+    .crontab-info-value {
+      flex: 1;
+    }
+
+    .crontab-info-list {
+      flex: 1;
+
+      .crontab-info-item {
+        padding: 5px 0;
+        color: #409eff;
+        font-size: 14px;
+      }
+    }
+  }
+}
+
+// Cron子组件样式
+.popper-cron {
+  padding: 10px;
+
+  .cron-item {
+    margin-bottom: 15px;
+
+    .cron-radio-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+
+      .el-radio {
+        margin-right: 0;
+        height: auto;
+        align-items: flex-start;
+      }
+    }
+  }
+}

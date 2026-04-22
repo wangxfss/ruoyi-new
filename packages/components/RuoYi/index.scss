@@ -1,0 +1,15 @@
+// RuoYi 组件样式
+
+// Git/Doc 图标样式
+.el-icon {
+  &.svg-icon {
+    cursor: pointer;
+    font-size: 18px;
+    color: #5a5e66;
+    transition: color 0.3s;
+
+    &:hover {
+      color: #409eff;
+    }
+  }
+}

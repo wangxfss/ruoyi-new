@@ -1,0 +1,50 @@
+# Source files
+packages/
+examples/
+public/
+
+# Config files
+.vscode/
+.idea/
+*.config.js
+*.config.ts
+tsconfig.json
+tsconfig.node.json
+
+# Development files
+node_modules/
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Git
+.git/
+.gitignore
+
+# CI
+.github/
+.travis.yml
+.gitlab-ci.yml
+
+# Documentation (keep README.md)
+docs/
+*.md
+!README.md
+!LICENSE
+
+# Test files
+tests/
+__tests__/
+*.spec.ts
+*.test.ts
+coverage/
+
+# Build cache
+.cache/
+.temp/
+
+# Source maps (optional, you might want to include them)
+# *.map

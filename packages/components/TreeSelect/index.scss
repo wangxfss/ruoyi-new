@@ -1,0 +1,25 @@
+// TreeSelect 样式
+.tree-select {
+  .tree-select-input {
+    .el-select-dropdown__item {
+      height: auto;
+      line-height: normal;
+      padding: 0;
+      background: #fff;
+      overflow: auto;
+      max-height: 274px;
+    }
+
+    .el-tree {
+      padding: 10px;
+
+      .el-tree-node__label {
+        font-weight: normal;
+      }
+    }
+  }
+
+  .tree-select-option {
+    display: none;
+  }
+}

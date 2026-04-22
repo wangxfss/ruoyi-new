@@ -1,0 +1,77 @@
+// 若依主题变量
+
+// 主色调
+$ruoyi-primary: #1890ff;
+$ruoyi-success: #52c41a;
+$ruoyi-warning: #faad14;
+$ruoyi-danger: #ff4d4f;
+$ruoyi-info: #909399;
+
+// 文字颜色
+$ruoyi-text-primary: #303133;
+$ruoyi-text-regular: #606266;
+$ruoyi-text-secondary: #909399;
+$ruoyi-text-placeholder: #c0c4cc;
+
+// 边框颜色
+$ruoyi-border-base: #dcdfe6;
+$ruoyi-border-light: #e4e7ed;
+$ruoyi-border-lighter: #ebeef5;
+$ruoyi-border-extra-light: #f2f6fc;
+
+// 填充色
+$ruoyi-fill-base: #f0f2f5;
+$ruoyi-fill-light: #f5f7fa;
+$ruoyi-fill-lighter: #fafafa;
+$ruoyi-fill-extra-light: #fafcff;
+
+// 背景色
+$ruoyi-bg-color: #f8f8f9;
+$ruoyi-bg-white: #ffffff;
+$ruoyi-bg-black: #000000;
+
+// 侧边栏
+$ruoyi-sidebar-width: 200px;
+$ruoyi-sidebar-collapsed-width: 54px;
+$ruoyi-sidebar-bg: #304156;
+$ruoyi-sidebar-text: #bfcbd9;
+$ruoyi-sidebar-active-text: #409eff;
+
+// 顶部导航
+$ruoyi-navbar-height: 50px;
+$ruoyi-tags-view-height: 34px;
+
+// 间距
+$ruoyi-padding-base: 4px;
+$ruoyi-padding-small: 8px;
+$ruoyi-padding: 12px;
+$ruoyi-padding-medium: 16px;
+$ruoyi-padding-large: 20px;
+
+// 字体大小
+$ruoyi-font-size-extra-large: 20px;
+$ruoyi-font-size-large: 18px;
+$ruoyi-font-size-medium: 16px;
+$ruoyi-font-size-base: 14px;
+$ruoyi-font-size-small: 13px;
+$ruoyi-font-size-extra-small: 12px;
+
+// 圆角
+$ruoyi-border-radius-base: 4px;
+$ruoyi-border-radius-small: 2px;
+$ruoyi-border-radius-round: 20px;
+$ruoyi-border-radius-circle: 100%;
+
+// 阴影
+$ruoyi-box-shadow-base: 0 2px 4px rgba(0, 0, 0, 0.12), 0 0 6px rgba(0, 0, 0, 0.04);
+$ruoyi-box-shadow-light: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+$ruoyi-box-shadow-dark: 0 2px 4px rgba(0, 0, 0, 0.12), 0 0 6px rgba(0, 0, 0, 0.12);
+
+// 过渡
+$ruoyi-transition-duration: 0.3s;
+$ruoyi-transition-duration-fast: 0.2s;
+
+// z-index
+$ruoyi-index-normal: 1;
+$ruoyi-index-top: 1000;
+$ruoyi-index-popper: 2000;

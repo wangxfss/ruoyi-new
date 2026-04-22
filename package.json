@@ -1,0 +1,81 @@
+{
+  "name": "yt-vue3-components",
+  "version": "1.0.0",
+  "description": "若依Vue3组件库 - 基于Element Plus的企业级组件库",
+  "main": "dist/index.cjs.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "style": "dist/style.css",
+  "exports": {
+    ".": {
+      "import": "./dist/index.esm.js",
+      "require": "./dist/index.cjs.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./dist/style.css": "./dist/style.css"
+  },
+  "files": [
+    "dist",
+    "es",
+    "lib",
+    "packages",
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "vite --config vite.config.example.ts",
+    "build": "vite build && vue-tsc --declaration --emitDeclarationOnly",
+    "build:example": "vite build --config vite.config.example.ts",
+    "preview": "vite preview",
+    "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs,.ts,.tsx,.cts,.mts --fix",
+    "format": "prettier --write ."
+  },
+  "keywords": [
+    "ruoyi",
+    "vue3",
+    "element-plus",
+    "components",
+    "admin",
+    "ui"
+  ],
+  "author": "RuoYi",
+  "license": "MIT",
+  "peerDependencies": {
+    "element-plus": "^2.4.0",
+    "vue": "^3.3.0"
+  },
+  "devDependencies": {
+    "@element-plus/icons-vue": "^2.1.0",
+    "@types/file-saver": "^2.0.7",
+    "@types/js-cookie": "^3.0.6",
+    "@types/node": "^20.10.0",
+    "@types/path-browserify": "^1.0.3",
+    "@vitejs/plugin-vue": "^4.5.0",
+    "@vueup/vue-quill": "^1.2.0",
+    "@vueuse/core": "^10.5.0",
+    "axios": "^1.6.0",
+    "element-plus": "^2.4.0",
+    "file-saver": "^2.0.5",
+    "fuse.js": "^7.0.0",
+    "js-cookie": "^3.0.0",
+    "nprogress": "^0.2.0",
+    "path-browserify": "^1.0.1",
+    "path-to-regexp": "^6.2.1",
+    "pinia": "^2.1.0",
+    "sass": "^1.69.0",
+    "screenfull": "^6.0.2",
+    "typescript": "^5.3.0",
+    "vite": "^5.0.0",
+    "vite-plugin-dts": "^3.6.0",
+    "vue": "^3.3.0",
+    "vue-router": "^4.2.0",
+    "vue-tsc": "^2.2.12"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yangzongzhuan/RuoYi-Vue3"
+  },
+  "bugs": {
+    "url": "https://github.com/yangzongzhuan/RuoYi-Vue3/issues"
+  },
+  "homepage": "https://vue.ruoyi.vip"
+}

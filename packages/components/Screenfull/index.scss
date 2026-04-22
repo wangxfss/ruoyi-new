@@ -1,0 +1,16 @@
+// Screenfull 样式
+.screenfull-container {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0 10px;
+  height: 100%;
+  font-size: 18px;
+  color: #5a5e66;
+  transition: background 0.3s;
+
+  &:hover {
+    background: rgba(0, 0, 0, 0.025);
+  }
+}

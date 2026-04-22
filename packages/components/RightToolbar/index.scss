@@ -1,0 +1,15 @@
+// RightToolbar 样式
+.top-right-btn {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+}
+
+// 显隐列弹窗
+.el-dialog {
+  .el-transfer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}

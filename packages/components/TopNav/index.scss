@@ -1,0 +1,47 @@
+// TopNav 样式
+.top-nav-container {
+  flex: 1;
+  overflow: hidden;
+
+  .top-menu {
+    border: none;
+
+    .el-menu-item {
+      height: 50px;
+      line-height: 50px;
+      border-bottom: none;
+      padding: 0 15px;
+
+      &:hover {
+        background-color: rgba(0, 0, 0, 0.1) !important;
+      }
+
+      &.is-active {
+        background-color: rgba(0, 0, 0, 0.2) !important;
+        border-bottom: none;
+      }
+
+      .svg-icon {
+        margin-right: 5px;
+        font-size: 16px;
+        vertical-align: middle;
+      }
+    }
+  }
+}
+
+// 响应式处理
+@media screen and (max-width: 1200px) {
+  .top-nav-container {
+    .top-menu {
+      .el-menu-item {
+        padding: 0 10px;
+        font-size: 13px;
+
+        .svg-icon {
+          font-size: 14px;
+        }
+      }
+    }
+  }
+}
